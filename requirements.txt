@@ -1,0 +1,9 @@
+numpy>=1.23
+torch>=2.0
+transformers>=4.36
+accelerate>=0.24
+sentencepiece>=0.1.99
+safetensors>=0.4.0
+scikit-learn>=1.2
+jsonlines>=4.0.0
+matplotlib>=3.7
